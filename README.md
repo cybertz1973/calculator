@@ -1,1 +1,1 @@
-# Simple Calculator
+# Team Calculator
